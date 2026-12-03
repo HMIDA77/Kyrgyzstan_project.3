@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kyrgyzstan — The Land of Mountains</title>
+<meta name="description" content="Discover Kyrgyzstan: its mountains, lakes, nomadic culture and traditional music.">
+<style>
+:root{--ink:#f5f3ed;--muted:#c6d0ce;--gold:#e5b96b;--deep:#102a2c;--panel:#17383a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0d2224;color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.sans,nav,.eyebrow,.btn,.fact strong,footer{font-family:Arial,sans-serif}
+nav{position:absolute;z-index:5;top:0;left:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:24px 7%;gap:20px}
+.logo{font-weight:800;letter-spacing:3px;font-size:14px}.navlinks{display:flex;gap:26px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}.navlinks a:hover{color:var(--gold)}
+.hero{min-height:92vh;display:flex;align-items:flex-end;padding:150px 9% 90px;position:relative;background:linear-gradient(90deg,rgba(5,22,24,.78),rgba(5,22,24,.12)),linear-gradient(0deg,rgba(5,22,24,.8),transparent 65%),url('https://commons.wikimedia.org/wiki/Special:FilePath/Kyrgyzstan%20Ala%20Archa%20National%20Park%2001.jpg') center/cover}
+.hero-content{max-width:720px}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:4px;font-size:11px;font-weight:bold}.hero h1{font-size:clamp(56px,10vw,118px);line-height:.92;margin:20px 0 25px;font-weight:400;letter-spacing:-3px}.hero p{max-width:530px;color:#e0e6e2;font:16px/1.8 Arial,sans-serif}.btn{display:inline-block;margin-top:20px;padding:13px 22px;border:1px solid var(--gold);color:var(--gold);font-size:11px;letter-spacing:2px;text-transform:uppercase}.btn:hover{background:var(--gold);color:#102a2c}
+section{padding:95px 9%}.section-head{max-width:700px;margin-bottom:42px}.section-head h2{font-size:clamp(36px,5vw,60px);font-weight:400;line-height:1.05;margin:12px 0}.section-head p,.copy{font:15px/1.9 Arial,sans-serif;color:var(--muted)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;background:#102a2c}.about-img{width:100%;height:470px;object-fit:cover}.flag-card{margin-top:28px;max-width:430px}.flag-title{font: bold 11px Arial,sans-serif;letter-spacing:2px;color:var(--gold);margin-bottom:12px}.flag-art{display:block;width:100%;max-width:300px;height:auto;box-shadow:0 8px 24px #0005}.flag-card p{font:13px/1.8 Arial,sans-serif;color:var(--muted);max-width:480px;margin:12px 0 0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}.fact{border-top:1px solid #476365;padding-top:13px}.fact strong{display:block;color:var(--gold);font-size:11px;letter-spacing:1.5px;text-transform:uppercase}.fact span{font-size:19px}
+.gallery{background:#e9e5da;color:#142d2f}.gallery .section-head p{color:#526365}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.place{position:relative;min-height:350px;overflow:hidden;background:#234}.place img{width:100%;height:100%;min-height:350px;object-fit:cover;transition:transform .5s}.place:hover img{transform:scale(1.05)}.place:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.75))}.place h3{position:absolute;z-index:1;bottom:18px;left:22px;color:white;font-size:26px;font-weight:400;margin:0}
+.culture{background:#17383a}.culture-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.culture-grid img{width:100%;height:440px;object-fit:cover}.culture h3{font-size:29px;font-weight:400;margin:0 0 10px}.culture p{font:15px/1.9 Arial,sans-serif;color:var(--muted);margin:0 0 26px}
+.music{background:#0d2224;text-align:center}.music .section-head{margin:0 auto 30px}.music-box{max-width:760px;margin:auto;background:#17383a;padding:16px;border:1px solid #355557}.music-box iframe{width:100%;aspect-ratio:16/9;border:0;display:block}.music-note{font:13px/1.7 Arial,sans-serif;color:var(--muted);margin:18px auto 0;max-width:650px}
+.facts-band{background:#d7b77a;color:#132c2d;text-align:center}.facts-band h2{font-size:clamp(34px,5vw,58px);font-weight:400;margin:0 0 30px}.funfacts{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.funfacts div{padding:20px;border-top:1px solid rgba(19,44,45,.35)}.funfacts strong{font-size:34px;display:block}.funfacts span{font:13px/1.6 Arial,sans-serif}
+footer{padding:30px 8%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#aebfbd;font-size:11px;letter-spacing:1px}
+@media(max-width:760px){nav{padding:18px 6%;align-items:flex-start}.navlinks{gap:10px;flex-wrap:wrap;justify-content:flex-end;font-size:9px}.hero{min-height:80vh;padding:130px 7% 65px}.hero h1{font-size:64px}.about,.culture-grid{grid-template-columns:1fr;gap:30px}.about-img,.culture-grid img{height:300px}.cards{grid-template-columns:1fr}.place,.place img{min-height:270px}.funfacts{grid-template-columns:1fr}.section-head h2{font-size:42px}section{padding:70px 7%}.facts{gap:14px}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#">KYRGYZSTAN<span style="color:var(--gold)">.</span></a><div class="navlinks"><a href="#about">About</a><a href="#nature">Nature</a><a href="#culture">Culture</a><a href="#music">Music</a></div></nav>
+<header class="hero">
+ <div class="hero-content"><div class="eyebrow">Central Asia · A world of its own</div><h1>The land<br>of mountains.</h1><p>Where crystal-clear lakes meet the clouds, ancient traditions live on, and every journey feels like a new discovery.</p><a class="btn" href="#about">Discover Kyrgyzstan ↓</a></div>
+</header>
+<section class="about" id="about">
+ <div><div class="eyebrow">01 — Get to know the country</div><div class="section-head"><h2>A small country with a big spirit.</h2><p>Kyrgyzstan is a beautiful, mountainous country in Central Asia. It is famous for its amazing landscapes and nomadic traditions.</p></div>
+ <div class="facts">
+  <div class="fact"><strong>Capital</strong><span>Bishkek</span></div><div class="fact"><strong>Continent</strong><span>Asia</span></div>
+  <div class="fact"><strong>Languages</strong><span>Kyrgyz & Russian</span></div><div class="fact"><strong>Currency</strong><span>Kyrgyzstani som</span></div>
+  <div class="fact"><strong>Population</strong><span>About 7 million</span></div><div class="fact"><strong>Flag</strong><span>Red with a golden sun</span></div>
+ </div>
+ <div class="flag-card"><div class="flag-title">THE KYRGYZSTAN FLAG</div><svg class="flag-art" viewBox="0 0 300 180" role="img" aria-label="Flag of Kyrgyzstan: red field with a golden sun and tunduk symbol"><rect width="300" height="180" rx="5" fill="#e8112d"/><g transform="translate(150 90)" fill="#ffdf00"><circle r="43"/><g id="ray"><path d="M-5 -82 Q0 -91 5 -82 L4 -49 L-4 -49Z"/></g><use href="#ray" transform="rotate(30)"/><use href="#ray" transform="rotate(60)"/><use href="#ray" transform="rotate(90)"/><use href="#ray" transform="rotate(120)"/><use href="#ray" transform="rotate(150)"/><use href="#ray" transform="rotate(180)"/><use href="#ray" transform="rotate(210)"/><use href="#ray" transform="rotate(240)"/><use href="#ray" transform="rotate(270)"/><use href="#ray" transform="rotate(300)"/><use href="#ray" transform="rotate(330)"/><circle r="25" fill="#e8112d"/><path d="M-24 -2 Q0 -25 24 -2 M-24 5 Q0 -18 24 5 M-19 12 Q0 -6 19 12 M0 -22 V20 M-22 0 H22" fill="none" stroke="#ffdf00" stroke-width="4"/></g></svg><p>The red background represents courage. The golden sun has 40 rays, symbolising the 40 tribes of the Kyrgyz people. The centre shows a <em>tunduk</em>, the top opening of a traditional yurt.</p></div>
+ </div>
+ <img class="about-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kyrgyzstan%20landscape%20%281%29.jpg" alt="A real photograph of a Kyrgyzstan mountain landscape">
+</section>
+<section class="gallery" id="nature">
+ <div class="section-head"><div class="eyebrow">02 — Wild and beautiful</div><h2>Nature without limits.</h2><p>More than 90% of the country is mountainous. These places show why Kyrgyzstan is loved by hikers and nature lovers.</p></div>
+ <div class="cards">
+  <article class="place"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Issyk-Kul%20Lake.JPG" alt="Issyk Kul lake and mountains"><h3>Issyk-Kul Lake</h3></article>
+  <article class="place"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kyrgyzstan%20Ala%20Archa%20National%20Park%2002.jpg" alt="Ala Archa national park"><h3>Ala-Archa Park</h3></article>
+  <article class="place"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ala-Bel%20pass%2C%20Kyrgyzstan%20%2843780867434%29.jpg" alt="Mountain pass in Kyrgyzstan"><h3>Mountain Passes</h3></article>
+ </div>
+</section>
+<section class="culture" id="culture">
+ <div class="culture-grid">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alay%20District%20landscape%20Kyrgyzstan%20-%20yurt.jpg" alt="Traditional Kyrgyz yurt in the countryside">
+  <div><div class="eyebrow">03 — A living heritage</div><h2 style="font-size:clamp(38px,5vw,58px);font-weight:400;line-height:1.05">Traditions close to nature.</h2>
+   <h3>The yurt</h3><p>A yurt is a round, portable home traditionally used by nomadic families. It is designed for life on the move.</p>
+   <h3>Eagle hunting</h3><p>Some Kyrgyz hunters train golden eagles, a tradition passed down through generations.</p>
+   <h3>The komuz</h3><p>The komuz is a traditional three-string instrument. Its music is an important part of Kyrgyz culture.</p>
+  </div>
+ </div>
+</section>
+<section class="music" id="music">
+ <div class="section-head"><div class="eyebrow">04 — Listen to the culture</div><h2>Hear the sound of Kyrgyzstan.</h2><p>Discover the komuz, a traditional Kyrgyz string instrument, through this cultural music video.</p></div>
+ <div class="music-box"><iframe src="https://www.youtube-nocookie.com/embed/AZl0OUEUbHQ" title="Traditional Kyrgyz music played with komuz" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>
+ <p class="music-note">Traditional Kyrgyz komuz music, performed inside a yurt. Press play to listen.</p>
+</section>
+<section class="facts-band">
+ <div class="eyebrow" style="color:#27494a">05 — Did you know?</div><h2>Little facts, big surprises.</h2>
+ <div class="funfacts">
+  <div><strong>90%+</strong><span>of Kyrgyzstan is covered by mountains.</span></div>
+  <div><strong>3 strings</strong><span>The traditional komuz usually has three strings.</span></div>
+  <div><strong>Nomadic life</strong><span>Horse culture and yurts remain important symbols of the country.</span></div>
+ </div>
+</section>
+<footer><span>KYRGYZSTAN — THE LAND OF MOUNTAINS</span><span>School project · Explore the world</span></footer>
+</body></html>
